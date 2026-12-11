@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 399"
+  short_description: "稚墨点彩：把照片转成暖白纸上的歪斜墨线绘本画，只留一色点彩"
+  default_prompt: "Use $xxd-panel-399 to turn my photo into Wobbly Ink Picture Book artwork."

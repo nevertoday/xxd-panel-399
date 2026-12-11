@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 399｜Wobbly Ink Picture Book: keeps the photograph in the upper half and redraws its main subject, gestures and telling objects below as a European picture-book illustration on warm white. The drawing uses trembling free black ink, open broken contours, dry-brush ink masses and coloured-pencil hatching, with naive, slightly skewed shapes. Black, white and grey carry most of the image; one vivid colour drawn from the photograph marks a few key strokes. The subject sits centrally in a stable triangular arrangement, with small objects balancing it at the sides, broad margins and more open space above than below. No lettering or decoration is added to the drawing. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-399 or asks for a wobbly ink, picture-book drawing with a single colour accent from a photo.",
+  "short_description": "稚墨点彩：把照片转成暖白纸上的歪斜墨线绘本画，只留一色点彩",
+  "zh-CN": {
+    "name": "稚墨点彩",
+    "tagline": "上半保留照片，下半用颤动墨线和一色点彩重画成绘本插画。",
+    "look": "上半是原照片，下半落在暖白底上，把主体、动作和有代表性的物件画成略带歪斜的大形，零碎物件化作随手涂鸦。黑色墨线颤动、时有断开，旁有毛笔干擦墨块和铅笔排线；黑白灰撑起画面，只从照片取最鲜明的一色点在关键几笔。主体在下半中央组成稳定的三角形，两侧小物形成斜向平衡，四边留宽，头顶空白多于脚下。画面不加文字，也不在留白处添装饰。",
+    "traits": [
+      "颤动断续的黑墨线",
+      "毛笔干擦与铅笔排线",
+      "暖白纸面",
+      "单色鲜亮点缀",
+      "中央三角构图"
+    ],
+    "good": [
+      "主体和动作清楚的单人或单只动物",
+      "一辆自行车、一束花或一件日常用品",
+      "轮廓醒目的小建筑、海边船只或简洁街景"
+    ],
+    "poor": [
+      "必须保留照片里全部细节和真实比例的需求",
+      "需要画面出现标题、说明或标牌文字的需求",
+      "主体难以辨认或杂物过多、难以归纳成大形的照片"
+    ]
+  },
+  "en": {
+    "name": "Wobbly Ink Picture Book",
+    "tagline": "Keeps the photo above and redraws it below in wobbly ink with one vivid colour accent.",
+    "look": "The upper half remains a photograph; below, the main subject, gesture and telling objects become slightly skewed, naive forms on warm white, while small details turn into casual doodles. Trembling black ink lines break open in places, with dry-brush ink masses and coloured-pencil hatching; black, white and grey carry the drawing, and one vivid colour from the photo marks a few key strokes. The subject sits centrally in a stable triangle, balanced by small objects at the sides. Broad margins leave more space above the drawing than below. No lettering or decoration is added to the empty areas.",
+    "traits": [
+      "Wobbly broken ink lines",
+      "Dry-brush and pencil hatching",
+      "Warm white ground",
+      "Single vivid accent colour",
+      "Central triangular composition"
+    ],
+    "good": [
+      "One person or animal with a clear pose",
+      "A bicycle, flower bunch or everyday object",
+      "A small building, boat or simple street scene with a clear outline"
+    ],
+    "poor": [
+      "Requests to preserve every photographic detail and true proportions",
+      "Requests for titles, captions or sign lettering in the drawing",
+      "Photos with an unclear subject or too much clutter to reduce to large forms"
+    ]
+  },
+  "ja": {
+    "name": "ゆれる墨線絵本",
+    "tagline": "上には写真を残し、下には揺れる墨線と一色の差し色で描き直します。",
+    "look": "上半分には元の写真を残し、下半分では主役や動き、印象的な小物を、少しゆがんだ素朴な形にして暖かな白地に描きます。細かな物は気ままな落書きのように置き換えます。黒い墨線は揺れ、ところどころ途切れ、筆のかすれた墨の面と色鉛筆のハッチングが重なります。黒、白、灰色を中心にし、写真から選んだ最も鮮やかな一色を要所に置きます。主役は下半分の中央で安定した三角形をつくり、両側の小物が斜めに釣り合います。四辺に広い余白を取り、上側を下側より広く空け、文字や飾りは加えません。",
+    "traits": [
+      "揺れて途切れる黒い墨線",
+      "筆のかすれと色鉛筆の線",
+      "暖かな白い紙面",
+      "一色だけの鮮やかな差し色",
+      "中央の三角構図"
+    ],
+    "good": [
+      "姿がはっきりした一人の人物や一匹の動物",
+      "自転車、花束、身近な道具",
+      "輪郭の分かりやすい小さな建物や船、簡素な街並み"
+    ],
+    "poor": [
+      "写真の細部や正確な比率をすべて残したい場合",
+      "絵の中に題名や説明、看板の文字を入れたい場合",
+      "主役が分かりにくい、または物が多すぎて大きな形にまとめにくい写真"
+    ]
+  },
+  "ko": {
+    "name": "흔들먹 그림책",
+    "tagline": "위쪽에는 사진을 남기고 아래쪽은 흔들리는 먹선과 한 가지 색으로 다시 그립니다.",
+    "look": "위쪽 절반은 원래 사진으로 남고, 아래쪽은 주제와 동작, 특징적인 물건을 따뜻한 흰 바탕 위에 약간 비뚤고 소박한 형태로 그립니다. 자잘한 물건은 즉흥적인 낙서 기호로 바뀝니다. 검은 먹선은 흔들리고 군데군데 끊기며, 붓의 마른 먹자국과 색연필 빗금이 더해집니다. 흑백과 회색이 그림을 이루고 사진에서 가장 선명한 한 가지 색만 중요한 몇 군데에 들어갑니다. 주제는 아래쪽 중앙에서 안정적인 삼각형을 이루고 양옆의 작은 물건들이 비스듬히 균형을 잡습니다. 사방에 넓은 여백을 두며 위쪽 여백이 아래쪽보다 넓습니다. 글자나 장식은 넣지 않습니다.",
+    "traits": [
+      "흔들리고 끊기는 검은 먹선",
+      "마른 붓자국과 색연필 빗금",
+      "따뜻한 흰 바탕",
+      "한 가지 선명한 포인트 색",
+      "중앙 삼각 구도"
+    ],
+    "good": [
+      "자세가 뚜렷한 한 사람이나 한 마리 동물",
+      "자전거, 꽃다발, 일상용품",
+      "윤곽이 분명한 작은 건물이나 배, 단순한 거리 풍경"
+    ],
+    "poor": [
+      "사진의 세부와 정확한 비율을 모두 보존해야 하는 경우",
+      "그림에 제목이나 설명, 간판 글자를 넣어야 하는 경우",
+      "주제가 불분명하거나 큰 형태로 줄이기 어려울 만큼 복잡한 사진"
+    ]
+  },
+  "ar": {
+    "name": "حكاية بالحبر المرتجف",
+    "tagline": "يُبقي الصورة في الأعلى، ويرسمها أدناه بحبر مرتجف ولمسة من لون واحد.",
+    "look": "يبقى النصف العلوي صورة فوتوغرافية، أما النصف السفلي فيحوّل العنصر الأساسي وحركته والأشياء الدالة إلى أشكال بسيطة مائلة قليلاً على أرضية بيضاء دافئة، وتصبح التفاصيل الصغيرة رموزاً مرسومة بعفوية. تتذبذب الخطوط السوداء وتنقطع أحياناً، وترافقها مساحات حبر جافة وخطوط تهشير بقلم ملوّن. يحمل الأسود والأبيض والرمادي الرسم، ولا يظهر من الصورة إلا لون واحد زاهٍ في بضع لمسات أساسية. يستقر العنصر في وسط النصف السفلي ضمن تكوين مثلثي، وتوازنه أشياء صغيرة على الجانبين. تحيط بالرسم هوامش واسعة، والفراغ فوقه أكبر من الفراغ تحته. لا تُضاف كتابة أو زخارف إلى المساحات الخالية.",
+    "traits": [
+      "خطوط حبر سوداء مرتجفة ومتقطعة",
+      "حبر جاف وتهشير بالقلم الملوّن",
+      "أرضية بيضاء دافئة",
+      "لمسة واحدة من لون زاهٍ",
+      "تكوين مثلثي في الوسط"
+    ],
+    "good": [
+      "شخص واحد أو حيوان واحد بوضعية واضحة",
+      "دراجة أو باقة زهور أو غرض يومي",
+      "مبنى صغير أو قارب أو مشهد شارع بسيط واضح المعالم"
+    ],
+    "poor": [
+      "الحاجة إلى إبقاء كل تفاصيل الصورة ونسبها الواقعية",
+      "الحاجة إلى عنوان أو شرح أو كتابة لافتة داخل الرسم",
+      "صور يصعب تمييز عنصرها الأساسي أو اختزاله بسبب كثرة التفاصيل"
+    ]
+  }
+}
