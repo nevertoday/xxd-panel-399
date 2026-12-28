@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 399｜Wobbly Ink Picture Book: keeps the photograph in the upper half and redraws its main subject, gestures and telling objects below as a European picture-book illustration on warm white. The drawing uses trembling free black ink, open broken contours, dry-brush ink masses and coloured-pencil hatching, with naive, slightly skewed shapes. Black, white and grey carry most of the image; one vivid colour drawn from the photograph marks a few key strokes. The subject sits centrally in a stable triangular arrangement, with small objects balancing it at the sides, broad margins and more open space above than below. No lettering or decoration is added to the drawing. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-399 or asks for a wobbly ink, picture-book drawing with a single colour accent from a photo.",
-  "short_description": "稚墨点彩：把照片转成暖白纸上的歪斜墨线绘本画，只留一色点彩",
+  "short_description": "抖动黑轮廓·彩铅排线·旅行写生稿：把照片转成暖白纸上的歪斜墨线绘本画，只留一色点彩",
   "zh-CN": {
-    "name": "稚墨点彩",
+    "name": "抖动黑轮廓·彩铅排线·旅行写生稿",
+    "old_name": "稚墨点彩",
+    "open": "原图里齐整的轮廓，到了下半幅都松成了歪扭的黑色断线。背景大半让给暖白纸面，全靠彩铅扫出亮色。",
+    "points": [
+      {
+        "title": "把绿叶涂满，花就亮了",
+        "text": "玻璃瓶白花那张，两朵白花几乎没涂色，直接露着暖白的纸底，窗帘也空着，叶子却用草绿彩铅密密排满了。绿叶这么把空花瓣一围，原本逆光发暗的花束反倒亮堂了。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "瓷杯画出了纸笔手感",
+        "text": "光滑的瓷器也能摸出粗纸味。端咖啡杯那张，杯身和咖啡都用彩铅排了线。原本滑溜的杯身像只粗面纸杯，端在手里不冰也不滑。右下角多添了两颗咖啡豆，正好和左边的手配平。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "勾边的时候留点缺口，画成抖动的不闭合断线，形体自然就松快了。底子用黑白灰打好，再挑一种亮色用彩铅排线涂实。挪去画红邮筒也管用，路灯用灰黑断线带过，单把邮筒涂红就鲜活了。",
+    "trick_prompt": "暖白纸底绘本插画，用颤动的不闭合黑线勾出歪斜大形；黑白灰作底，挑一种亮色用彩铅排线涂实，宽留白无文字。",
+    "when": "背景偏乱的日常照正适合：靠墙的单车、窗台上的猫，或者桌上的插花。",
     "tagline": "上半保留照片，下半用颤动墨线和一色点彩重画成绘本插画。",
     "look": "上半是原照片，下半落在暖白底上，把主体、动作和有代表性的物件画成略带歪斜的大形，零碎物件化作随手涂鸦。黑色墨线颤动、时有断开，旁有毛笔干擦墨块和铅笔排线；黑白灰撑起画面，只从照片取最鲜明的一色点在关键几笔。主体在下半中央组成稳定的三角形，两侧小物形成斜向平衡，四边留宽，头顶空白多于脚下。画面不加文字，也不在留白处添装饰。",
     "traits": [
